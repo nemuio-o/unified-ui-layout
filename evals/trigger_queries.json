@@ -1,0 +1,42 @@
+{
+  "skill": "unified-ui-layout",
+  "version": "1.0.0",
+  "should_trigger": {
+    "train": [
+      "このSaaS管理画面の余白がバラバラで枠線も二重になっているから、8pxベースとStack設計でスッキリ整えて",
+      "左サイドバー固定＋右ワークエリア伸縮の24カラム分析ダッシュボードを1440px基準で設計して、スマホでは1ペインに畳んで",
+      "技術ドキュメントサイトの日本語本文が読みにくいから、行間と最大幅を整えて12カラムの上下型レイアウトに作り直して",
+      "Design a unified CSS spacing token system (2px to 160px) with margin-free Stack/Inline primitives and a Bleed utility so cards stop fighting over margins",
+      "レスポンシブでモバイルのボトムバーからタブレットのレール、デスクトップのリスト詳細＋右インスペクタ3ペインに変形する骨格CSSを書いて",
+      "スマホで問い合わせフォームのinputが縦に潰れてボタンも小さすぎるから、44px以上のタッチターゲットと余白を全部直して",
+      "Write a designer-to-engineer grid handoff spec with fixed gutters, even pixel dimensions, and explicit start-to-end column spans across 5 breakpoints",
+      "このLPのHTML/CSSのレイアウト品質を監査して、余白トークン逸脱やブレークポイント欠落をP0〜P3でレポートして"
+    ],
+    "validation": [
+      "Build a bilingual Japanese/English product landing page with balanced 12-column grids, equal-height feature cards, and optical icon-text alignment",
+      "管理画面の設定ページがごちゃごちゃしてAI生成っぽいから、近接と面トーン差を優先して不要な枠線を減らしたい",
+      "Create an adaptive List-detail workspace with a resizable drag handle, 360px supporting pane, and RTL logical CSS properties",
+      "カード内の画像を親paddingを無視して端まで広げたいけど負マージンを直書きしたくない。Bleedパターンとトークンで組んで",
+      "Refactor this dashboard CSS that uses percentage grid gaps and odd 15px/19px margins into immutable spacing tokens and fixed gutters"
+    ]
+  },
+  "should_not_trigger": {
+    "train": [
+      "赤と黄色の爆発エフェクトが目立つスーパーの特売チラシ風LPを作って",
+      "UnityのアクションRPG向けにネオン発光する派手なバトルHUDをデザインして",
+      "PostgreSQLの複合インデックスとマイグレーションSQLを最適化して",
+      "Debug a Rust tokio async channel deadlock in our background worker service",
+      "Write pytest unit tests with mocked Stripe webhooks for our billing FastAPI endpoint",
+      "Create a custom Three.js WebGL particle shader with audio-reactive bloom effects",
+      "Design a vector company logo mark and brand mascot illustration in SVG",
+      "ExcelのピボットテーブルとXLOOKUPで月次売上ダッシュボードの数式を作って"
+    ],
+    "validation": [
+      "Fix a React useEffect stale closure bug causing duplicate API calls on form submit",
+      "GitHub ActionsのpnpmキャッシュとPlaywright並列実行を高速化するYAMLを書いて",
+      "Create a flashing gold casino slot-machine promotional banner for a weekend sale",
+      "Optimize SQLite FTS5 full-text search ranking queries for 500k Japanese documents",
+      "Express.jsでOAuth2 PKCEのリフレッシュトークン更新ミドルウェアを実装して"
+    ]
+  }
+}
